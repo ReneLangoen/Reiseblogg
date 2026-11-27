@@ -280,15 +280,18 @@ permalink: /kart/
       const labelText = loc.label || loc.name || loc.id.replace(/[-_]/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
       // consider home the very first entry in the full locations list
       const isHome = indexAll === 0 || weekLabel === '0';
+      const hasMultipleWeeks = Array.isArray(loc.weeks) && loc.weeks.length > 1;
+      const markerWidth = hasMultipleWeeks ? 44 : 24;
+      const markerHeight = 24;
       const markerIcon = L.divIcon({
           html: `
               <div class="map-marker">
-                <span class="map-marker-dot${isHome ? ' zero' : ''}" ${isHome ? '' : `style="background:${markerColor}"`}>${weekLabel}</span>
+                <span class="map-marker-dot${isHome ? ' zero' : ''}${hasMultipleWeeks ? ' multiple-weeks' : ''}" ${isHome ? '' : `style="background:${markerColor}"`}>${weekLabel}</span>
               </div>
             `,
           className: 'map-marker-wrapper',
-          iconSize: [24, 24],
-          iconAnchor: [12, 12]
+          iconSize: [markerWidth, markerHeight],
+          iconAnchor: [markerWidth / 2, markerHeight / 2]
         });
 
       const marker = L.marker([loc.lat, loc.lng], {
@@ -390,6 +393,12 @@ permalink: /kart/
         });
 
         const reportedWalkingDistances = (window.mapData.weeklyWalkingDistances || [])
+          .map(value => {
+            if (typeof value === 'number') return value;
+            if (typeof value !== 'string') return null;
+            const normalized = value.trim().replace(',', '.');
+            return /^\d+(?:\.\d+)?$/.test(normalized) ? Number(normalized) : null;
+          })
           .filter(distance => typeof distance === 'number' && Number.isFinite(distance) && distance >= 0);
         const walkingDistanceKm = reportedWalkingDistances.reduce((sum, distance) => sum + distance, 0);
         const totalDistance = distances.reduce((s, x) => s + x.d, 0) + walkingDistanceKm;
@@ -437,6 +446,7 @@ permalink: /kart/
         // render simplified summary HTML (user requested only three labels)
         const el = document.getElementById('statsSummary');
         const nbFmt = new Intl.NumberFormat('nb-NO', { maximumFractionDigits: 0 });
+        const walkingDistanceFmt = new Intl.NumberFormat('nb-NO', { maximumFractionDigits: 1 });
         const nauticalMileFmt = new Intl.NumberFormat('nb-NO', { maximumFractionDigits: 1 });
         const earthCircumferenceFmt = new Intl.NumberFormat('nb-NO', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
         const nf = v => typeof v === 'number' ? nbFmt.format(Math.round(v)) : v;
@@ -471,7 +481,7 @@ permalink: /kart/
           }
         });
         if (reportedWalkingDistances.length) {
-          pairs.push(['Distanse gått', `${nf(walkingDistanceKm)} km`]);
+          pairs.push(['Distanse gått', `${walkingDistanceFmt.format(walkingDistanceKm)} km`]);
         }
         pairs.push(['Total distanse', `${nf(distanseReist)} km = ${earthCircumferenceFmt.format(distanseReist / 40075)} ganger rundt jorden`]);
 

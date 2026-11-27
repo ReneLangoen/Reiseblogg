@@ -4,7 +4,7 @@ description: "Etter å ha frosset i Seoul dro vi til Phú Quốc for å tine opp
 location: "Phú Quốc, Vietnam"
 tags: [uke 8, Vietnam, Phú Quốc, tropisk, øyliv]
 week_label: "Uke 8"
-walking_distance_km:
+walking_distance_km: "59,2"
 
 images:
   - id: kom-oss-ikke-unna-regnet-her-heller

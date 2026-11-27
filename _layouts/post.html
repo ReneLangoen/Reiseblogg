@@ -4,14 +4,12 @@ layout: default
 
 <article class="post">
   <header class="post-header">
-    <p class="meta post-meta-line">
-      <span class="post-meta-details">
-        {{ page.date | date: "%B %-d, %Y" }}
-        {% if page.location %} · <a href="{{ '/kart/' | relative_url }}">📍 {{ page.location }}</a>{% endif %}
-        {% if page.week_label %} · {{ page.week_label }}{% endif %}
-      </span>
+    <p class="meta">
+      {{ page.date | date: "%B %-d, %Y" }}
+      {% if page.location %} · <a href="{{ '/kart/' | relative_url }}">📍 {{ page.location }}</a>{% endif %}
+      {% if page.week_label %} · {{ page.week_label }}{% endif %}
       {% if page.walking_distance_km != nil and page.walking_distance_km != '' %}
-        <span class="post-walking-distance">Distanse gått: {{ page.walking_distance_km }} km</span>
+        · Distanse gått: {{ page.walking_distance_km }} km
       {% endif %}
     </p>
     <h1>{{ page.title }}</h1>

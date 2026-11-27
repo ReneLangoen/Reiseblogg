@@ -363,6 +363,20 @@ locations:
     lat: 10.5851
     lng: 104.2067
 
+  - id: phnom-penh
+    label: Phnom Penh
+    weeks: [9, 10]
+    country: Cambodia
+    lat: 11.5730
+    lng: 104.8578
+
+  - id: sihanoukville
+    label: Sihanoukville
+    weeks: [9]
+    country: Cambodia
+    lat: 10.6220
+    lng: 103.5223
+
 routes:
 
   - from: bergen
@@ -648,15 +662,6 @@ routes:
 
 
 
-
-  - from: kampot
-    to: koh-rong
-    mode: "Båt"
-    points:
-      - [10.600925184769, 104.17026836507]
-      - [10.410877106330124, 103.51028810021035]
-      - [10.7157, 103.2473]
-
   - from: traeuy-kaoh
     to: dummy
     mode: "Scooter"
@@ -671,4 +676,21 @@ routes:
     to: dummy
     mode: "Scooter"
     distance_km: 17.3
+
+  - from: dummy
+    to: kampot
+    mode: "Scooter"
+    distance_km: 7.6
+
+
+  - from: kampot
+    to: koh-rong
+    mode: "Båt"
+    points:
+      - [10.600925184769, 104.17026836507]
+      - [10.410877106330124, 103.51028810021035]
+      - [10.7157, 103.2473]  - from: koh-rong
+    to: sihanoukville
+    mode: "Båt"
+    distance_km: 31.8
 

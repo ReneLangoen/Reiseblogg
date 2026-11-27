@@ -4,6 +4,7 @@ description: "Mandag 21. september satt vi kursen mot Bangkok. Her skal vi være
 location: "Bangkok, Thailand"
 tags: [uke 1, avreise, Bangkok, avklimatisering, regn og flom]
 week_label: "Uke 1"
+walking_distance_km: "46,1"
 images:
 
   - id: bergen

@@ -349,11 +349,11 @@ locations:
     lng: 104.3263
 
   - id: koh-rong
-    label: Koh rong
-    weeks: [9]
+    label: Koh Rong
+    weeks: [9, 10]
     country: Kambodsja
-    lat: 10.7157
-    lng: 103.2473
+    lat: 10.6830703
+    lng: 103.2878252
 
   - id: dummy
     label: Dummy
@@ -362,6 +362,20 @@ locations:
     ghost: true
     lat: 10.5851
     lng: 104.2067
+
+  - id: phnom-penh
+    label: Phnom Penh
+    weeks: [10]
+    country: Kambodsja
+    lat: 11.5730
+    lng: 104.8578
+
+  - id: sihanoukville
+    label: Sihanoukville
+    weeks: [10]
+    country: Kambodsja
+    lat: 10.643685951748934
+    lng: 103.50119810727048
 
 routes:
 
@@ -648,15 +662,6 @@ routes:
 
 
 
-
-  - from: kampot
-    to: koh-rong
-    mode: "Båt"
-    points:
-      - [10.600925184769, 104.17026836507]
-      - [10.410877106330124, 103.51028810021035]
-      - [10.7157, 103.2473]
-
   - from: traeuy-kaoh
     to: dummy
     mode: "Scooter"
@@ -676,4 +681,23 @@ routes:
     to: kampot
     mode: "Scooter"
     distance_km: 7.6
+
+
+  - from: kampot
+    to: koh-rong
+    mode: "Båt"
+    points:
+      - [10.600925184769, 104.17026836507]
+      - [10.410877106330124, 103.51028810021035]
+      - [10.6830703, 103.2878252]
+
+  - from: koh-rong
+    to: sihanoukville
+    mode: "Båt"
+    distance_km: 31.8
+
+  - from: sihanoukville
+    to: phnom-penh
+    mode: "Buss"
+    distance_km: 204.9
 

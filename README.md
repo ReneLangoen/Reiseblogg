@@ -90,9 +90,11 @@ Skriptet spør interaktivt om en rute fra forrige lokasjon, inkludert mellomstop
 (`ghost`-lokasjoner). Sett gjerne `NOMINATIM_EMAIL` i miljøet før bruk, slik at
 geokodingsoppslag mot OpenStreetMap Nominatim identifiserer seg riktig.
 
-Ukeinnlegg kan angi `walking_distance_km` som et tall i front matter, for eksempel
-`walking_distance_km: 42.5`. Distanse gått vises sammen med dato, sted og uke i
-innlegget og summeres på statistikksiden, inkludert i totaldistansen.
+Ukeinnlegg kan angi `walking_distance_km` i front matter, for eksempel
+`walking_distance_km: "42,5"`. Verdien må stå i anførselstegn når du bruker
+desimalkomma. Distanse gått vises sammen med dato, sted og uke i innlegget og i
+forhåndsvisningen på forsiden. Ukesdistansene summeres på statistikksiden og tas
+med i totaldistansen.
 
 `scripts/compute_route_distances.py` fyller inn manglende `distance_km` på eksisterende
 ruter. `scripts/compute_train_distance.py` estimerer togavstand via OSM-jernbanedata

@@ -22,7 +22,7 @@ title: Hjem
           <div class="post-card-image-wrap placeholder"></div>
         {% endif %}
         <div class="post-card-content">
-          <p class="meta">{{ post.date | date: "%b %-d, %Y" }}{% if post.location %} · {{ post.location }}{% endif %}</p>
+          <p class="meta">{{ post.date | date: "%b %-d, %Y" }}{% if post.location %} · {{ post.location }}{% endif %}{% if post.walking_distance_km != nil and post.walking_distance_km != '' %} · Distanse gått: {{ post.walking_distance_km }} km{% endif %}</p>
           <h3>{{ post.title }}</h3>
           <p>{% if post.description %}{{ post.description | strip_html }}{% else %}{{ post.excerpt | strip_html | truncate: 150 }}{% endif %}</p>
           <div class="tags">

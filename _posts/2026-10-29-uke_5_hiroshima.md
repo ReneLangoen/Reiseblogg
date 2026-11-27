@@ -4,6 +4,7 @@ description: "Vi står i kø i Kyoto, spiser biff og tar en bytur i Kobe, og bli
 location: "Kagoshima, Japan"
 tags: [uke 5, Japan, storbyer, mellomstore byer, Shinkansen, sightseeing, menneskemøter]
 week_label: "Uke 5"
+walking_distance_km: "74,1"
 images:
   - id: blogposituren
     src: "/pictures/week-5/blogposituren.jpeg"
