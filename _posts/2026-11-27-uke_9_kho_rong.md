@@ -1,7 +1,7 @@
 ---
 title: "Uke 9: Sjiraffer, pepper-is og en tropeøy til"
 description: "Vi ble minst fem dager lenger enn planlagt på Phú Quốc. En grensekryssing og noen bestikkelser senere var vi i Kambodsja, hvor vi fikk mygg i øynene på scootertur og pepper i isen. Og siden vi tydeligvis aldri får nok av tropeøytilværelsen, tok vi båten ut til Koh Rong."
-location: "Kho Rong, Kambodsja"
+location: "Phnom Penh, Kambodsja"
 tags: [uke 9, Vietnam, Phú Quốc, Kambodsja, Kampot, Kho Rong, tropisk, øyliv]
 week_label: "Uke 9"
 walking_distance_km: "51,1"
