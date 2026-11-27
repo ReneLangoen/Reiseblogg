@@ -446,13 +446,13 @@ permalink: /kart/
         // render simplified summary HTML (user requested only three labels)
         const el = document.getElementById('statsSummary');
         const nbFmt = new Intl.NumberFormat('nb-NO', { maximumFractionDigits: 0 });
-        const walkingDistanceFmt = new Intl.NumberFormat('nb-NO', { maximumFractionDigits: 1 });
-        const nauticalMileFmt = new Intl.NumberFormat('nb-NO', { maximumFractionDigits: 1 });
+        const roundWhole = value => Math.round(value);
         const earthCircumferenceFmt = new Intl.NumberFormat('nb-NO', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-        const nf = v => typeof v === 'number' ? nbFmt.format(Math.round(v)) : v;
+        const nf = v => typeof v === 'number' ? nbFmt.format(roundWhole(v)) : v;
         const antalLand = summary.estimatedCountries;
         const antalByer = summary.cities;
         const distanseReist = summary.totalDistanceKm;
+        const totalDistanceRounded = roundWhole(distanseReist);
 
         // compute per-mode distances
         const modeSums = {};
@@ -475,15 +475,15 @@ permalink: /kart/
         pairs.push(['Antall byer', String(antalByer)]);
         modesToShow.forEach(m => {
           if (m === 'Båt') {
-            pairs.push([`Distanse ${m}`, `${nauticalMileFmt.format(modeSums[m] / 1.852)} nautiske mil`]);
+            pairs.push([`Distanse ${m}`, `${nbFmt.format(roundWhole(modeSums[m] / 1.852))} nautiske mil`]);
           } else {
             pairs.push([`Distanse ${m}`, `${nf(modeSums[m])} km`]);
           }
         });
         if (reportedWalkingDistances.length) {
-          pairs.push(['Distanse gått', `${walkingDistanceFmt.format(walkingDistanceKm)} km`]);
+          pairs.push(['Distanse gått', `${nf(walkingDistanceKm)} km`]);
         }
-        pairs.push(['Total distanse', `${nf(distanseReist)} km = ${earthCircumferenceFmt.format(distanseReist / 40075)} ganger rundt jorden`]);
+        pairs.push(['Total distanse', `${nbFmt.format(totalDistanceRounded)} km = ${earthCircumferenceFmt.format(totalDistanceRounded / 40075)} ganger rundt jorden`]);
 
         let html = `<table>`;
         for (let i = 0; i < pairs.length; i += 2) {

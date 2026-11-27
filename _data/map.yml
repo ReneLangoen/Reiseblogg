@@ -325,6 +325,13 @@ locations:
     lat: 10.3807
     lng: 104.4871
 
+  - id: prek-chak
+    label: Prek Chak
+    country: Kambodsja
+    ghost: true
+    lat: 10.42803
+    lng: 104.45317
+
   - id: kampot
     label: Kampot
     weeks: [9]
@@ -656,10 +663,14 @@ routes:
     distance_km: 58.9
 
   - from: ha-tien
+    to: prek-chak
+    mode: "Bil"
+    distance_km: 7.5
+
+  - from: prek-chak
     to: kampot
     mode: "Bil"
-    distance_km: 50.9
-
+    distance_km: 43.4
 
 
   - from: traeuy-kaoh
@@ -688,7 +699,8 @@ routes:
     mode: "Båt"
     points:
       - [10.600925184769, 104.17026836507]
-      - [10.410877106330124, 103.51028810021035]
+      - [10.393056069259963, 103.81773970605339]
+      - [10.468361864771806, 103.5458722690477]
       - [10.6830703, 103.2878252]
 
   - from: koh-rong
