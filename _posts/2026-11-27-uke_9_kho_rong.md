@@ -265,7 +265,7 @@ images:
 
   - id: saltmarker-utenfor-kampot
     src: "/pictures/week-9/saltmarker_utenfor_kampot.jpeg"
-    caption: "Saltmarker utenfor kampot"
+    caption: "Saltfeltene utenfor kampot"
     city: "Kampot"
     country: "Kambodsja"
 
