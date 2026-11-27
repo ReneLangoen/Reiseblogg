@@ -325,6 +325,13 @@ locations:
     lat: 10.3807
     lng: 104.4871
 
+  - id: prek-chak
+    label: Prek Chak
+    country: Kambodsja
+    ghost: true
+    lat: 10.42803
+    lng: 104.45317
+
   - id: kampot
     label: Kampot
     weeks: [9]
@@ -349,11 +356,11 @@ locations:
     lng: 104.3263
 
   - id: koh-rong
-    label: Koh rong
-    weeks: [9]
+    label: Koh Rong
+    weeks: [9, 10]
     country: Kambodsja
-    lat: 10.7157
-    lng: 103.2473
+    lat: 10.6830703
+    lng: 103.2878252
 
   - id: dummy
     label: Dummy
@@ -365,17 +372,31 @@ locations:
 
   - id: phnom-penh
     label: Phnom Penh
-    weeks: [9, 10]
-    country: Cambodia
+    weeks: [10]
+    country: Kambodsja
     lat: 11.5730
     lng: 104.8578
 
   - id: sihanoukville
     label: Sihanoukville
-    weeks: [9]
+    weeks: [10]
+    country: Kambodsja
+    lat: 10.643685951748934
+    lng: 103.50119810727048
+
+  - id: siem-reap
+    label: Siem Reap
+    weeks: [10]
     country: Cambodia
-    lat: 10.6220
-    lng: 103.5223
+    lat: 13.3618
+    lng: 103.8590
+
+  - id: hanoi
+    label: Hanoi
+    weeks: [11]
+    country: Vietnam
+    lat: 21.0283
+    lng: 105.8540
 
 routes:
 
@@ -656,10 +677,14 @@ routes:
     distance_km: 58.9
 
   - from: ha-tien
+    to: prek-chak
+    mode: "Bil"
+    distance_km: 7.5
+
+  - from: prek-chak
     to: kampot
     mode: "Bil"
-    distance_km: 50.9
-
+    distance_km: 43.4
 
 
   - from: traeuy-kaoh
@@ -688,9 +713,22 @@ routes:
     mode: "Båt"
     points:
       - [10.600925184769, 104.17026836507]
-      - [10.410877106330124, 103.51028810021035]
-      - [10.7157, 103.2473]  - from: koh-rong
+      - [10.393056069259963, 103.81773970605339]
+      - [10.468361864771806, 103.5458722690477]
+      - [10.6830703, 103.2878252]
+
+  - from: koh-rong
     to: sihanoukville
     mode: "Båt"
     distance_km: 31.8
+
+  - from: sihanoukville
+    to: phnom-penh
+    mode: "Buss"
+    distance_km: 204.9
+
+  - from: phnom-penh
+    to: siem-reap
+    mode: "Buss"
+    distance_km: 313.9
 

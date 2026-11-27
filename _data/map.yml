@@ -341,7 +341,7 @@ locations:
 
   - id: traeuy-kaoh
     label: Traeuy Kaoh
-    country: 
+    country: Kambodsja
     ghost: true
     lat: 10.5694
     lng: 104.1897
@@ -383,6 +383,20 @@ locations:
     country: Kambodsja
     lat: 10.643685951748934
     lng: 103.50119810727048
+
+  - id: siem-reap
+    label: Siem Reap
+    weeks: [10]
+    country: Kambodsja
+    lat: 13.3618
+    lng: 103.8590
+
+  - id: hanoi
+    label: Hanoi
+    weeks: [11]
+    country: Vietnam
+    lat: 21.0283
+    lng: 105.8540
 
 routes:
 
@@ -712,4 +726,14 @@ routes:
     to: phnom-penh
     mode: "Buss"
     distance_km: 204.9
+
+  - from: phnom-penh
+    to: siem-reap
+    mode: "Buss"
+    distance_km: 313.9
+
+  - from: siem-reap
+    to: hanoi
+    mode: "Fly"
+    distance_km: 878.4
 
