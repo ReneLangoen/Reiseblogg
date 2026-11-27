@@ -16,6 +16,7 @@ permalink: /kart/
       <div class="map-legend-item" data-mode="Fly"><span class="map-legend-line" style="background:#1f78b4"></span>Fly</div>
       <div class="map-legend-item" data-mode="Bil"><span class="map-legend-line" style="background:#33a02c"></span>Bil</div>
       <div class="map-legend-item" data-mode="Buss"><span class="map-legend-line" style="background:#ff7f00"></span>Buss</div>
+      <div class="map-legend-item" data-mode="Scooter"><span class="map-legend-line" style="background:#b15928"></span>Scooter</div>
       <div class="map-legend-item" data-mode="Båt"><span class="map-legend-line" style="background:#6a3d9a"></span>Båt</div>
       <div class="map-legend-item" data-mode="Tog"><span class="map-legend-line" style="background:#e31a1c"></span>Tog</div>
     </div>
@@ -27,7 +28,8 @@ permalink: /kart/
   window.mapData = {
     locations: {{ site.data.map.locations | jsonify }},
     routes: {{ site.data.map.routes | jsonify }},
-    routePaths: {{ site.data.route_paths | jsonify }}
+    routePaths: {{ site.data.route_paths | jsonify }},
+    weeklyWalkingDistances: {{ site.posts | map: "walking_distance_km" | jsonify }}
   };
 </script>
 
@@ -49,9 +51,10 @@ permalink: /kart/
       Tog: '#e31a1c',
       Bil: '#33a02c',
       Buss: '#ff7f00',
+      Scooter: '#b15928',
       Båt: '#6a3d9a'
     };
-    const isRoadMode = mode => /bil|car|bus/i.test(String(mode || ''));
+    const isRoadMode = mode => /bil|car|bus|scooter/i.test(String(mode || ''));
 
     const openFreeMapLayer = L.maplibreGL({
       style: 'https://tiles.openfreemap.org/styles/liberty'
@@ -327,7 +330,7 @@ permalink: /kart/
       try {
         const locations = window.mapData && window.mapData.locations ? window.mapData.locations : [];
         const routes = window.mapData && window.mapData.routes ? window.mapData.routes : [];
-        const isRoadMode = mode => /bil|car|bus/i.test(String(mode || ''));
+        const isRoadMode = mode => /bil|car|bus|scooter/i.test(String(mode || ''));
 
         function haversine(lat1, lon1, lat2, lon2) {
           const R = 6371; // km
@@ -341,7 +344,9 @@ permalink: /kart/
 
         const summary = {};
         // Exclude the first location (home) from city/country counts
-        const countedLocations = locations.slice(1);
+        const countedLocations = locations.slice(1).filter(location =>
+          !(location.ghost && !String(location.country || '').trim())
+        );
         summary.cities = Math.max(0, countedLocations.length);
         summary.routes = routes.length;
 
@@ -384,7 +389,10 @@ permalink: /kart/
           distances.push({ d, from: r.from, to: r.to, mode: r.mode });
         });
 
-        const totalDistance = distances.reduce((s, x) => s + x.d, 0);
+        const reportedWalkingDistances = (window.mapData.weeklyWalkingDistances || [])
+          .filter(distance => typeof distance === 'number' && Number.isFinite(distance) && distance >= 0);
+        const walkingDistanceKm = reportedWalkingDistances.reduce((sum, distance) => sum + distance, 0);
+        const totalDistance = distances.reduce((s, x) => s + x.d, 0) + walkingDistanceKm;
         summary.totalDistanceKm = totalDistance;
 
         // bounding box and centroid
@@ -444,7 +452,7 @@ permalink: /kart/
         });
 
         // preferred display order
-        const order = ['Fly', 'Bil', 'Tog', 'Buss', 'Båt'];
+        const order = ['Fly', 'Bil', 'Tog', 'Buss', 'Scooter', 'Båt'];
         const modesToShow = [];
         // add known modes from order if present
         order.forEach(m => { if (modeSums[m]) modesToShow.push(m); });
@@ -462,6 +470,9 @@ permalink: /kart/
             pairs.push([`Distanse ${m}`, `${nf(modeSums[m])} km`]);
           }
         });
+        if (reportedWalkingDistances.length) {
+          pairs.push(['Distanse gått', `${nf(walkingDistanceKm)} km`]);
+        }
         pairs.push(['Total distanse', `${nf(distanseReist)} km = ${earthCircumferenceFmt.format(distanseReist / 40075)} ganger rundt jorden`]);
 
         let html = `<table>`;

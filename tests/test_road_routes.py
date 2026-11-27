@@ -57,6 +57,15 @@ class RoadRoutesTest(unittest.TestCase):
         self.assertEqual(paths["a-b"], [[9, 9], [8, 8]])
         self.assertEqual(yaml.safe_load(Path("_data/map.yml").read_text())["routes"][0]["distance_km"], 12.3)
 
+    def test_scooter_uses_directional_road_routing_and_path(self):
+        with patch.object(add_location, "road_route", return_value=(12.3, [(1, 2), (3, 4)])) as fetch:
+            distance = add_location.compute_route_distance("a", "b", "Scooter")
+            self.assertTrue(add_location.append_route("a", "b", "Scooter", distance_km=distance, calculate_distance=False))
+            self.assertEqual(fetch.call_count, 1)
+        paths = yaml.safe_load(self.paths.read_text())
+        self.assertEqual(paths["road--a-b"], [[1, 2], [3, 4]])
+        self.assertEqual(yaml.safe_load(Path("_data/map.yml").read_text())["routes"][0]["distance_km"], 12.3)
+
     def test_automatic_calculation_and_manual_distance(self):
         with patch.object(add_location, "road_route", return_value=(12.3, [(1, 2), (3, 4)])) as fetch:
             self.assertTrue(add_location.append_route("a", "b", "Bil"))
@@ -70,15 +79,20 @@ class RoadRoutesTest(unittest.TestCase):
 
     def test_backfill_is_incremental_and_preserves_distances(self):
         map_path = Path("_data/map.yml")
-        original = map_path.read_text() + "  - from: a\n    to: b\n    mode: Bil\n    distance_km: 99\n"
+        original = (
+            map_path.read_text()
+            + "  - from: a\n    to: b\n    mode: Bil\n    distance_km: 99\n"
+            + "  - from: b\n    to: a\n    mode: Scooter\n    distance_km: 12\n"
+        )
         map_path.write_text(original)
         with patch.object(add_location, "road_route", return_value=(12.3, [(1, 2), (3, 4)])) as fetch, \
              patch.object(sys, "argv", ["cache_road_routes.py", "--delay", "0"]):
             self.assertEqual(cache_road_routes.main(), 0)
             self.assertEqual(cache_road_routes.main(), 0)
-            self.assertEqual(fetch.call_count, 1)
+            self.assertEqual(fetch.call_count, 2)
         self.assertEqual(map_path.read_text(), original)
         self.assertIn("road--a-b", yaml.safe_load(self.paths.read_text()))
+        self.assertIn("road--b-a", yaml.safe_load(self.paths.read_text()))
 
     def test_backfill_reports_failed_routes(self):
         with Path("_data/map.yml").open("a") as file:

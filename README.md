@@ -90,18 +90,22 @@ Skriptet spør interaktivt om en rute fra forrige lokasjon, inkludert mellomstop
 (`ghost`-lokasjoner). Sett gjerne `NOMINATIM_EMAIL` i miljøet før bruk, slik at
 geokodingsoppslag mot OpenStreetMap Nominatim identifiserer seg riktig.
 
+Ukeinnlegg kan angi `walking_distance_km` som et tall i front matter, for eksempel
+`walking_distance_km: 42.5`. Distanse gått vises sammen med dato, sted og uke i
+innlegget og summeres på statistikksiden, inkludert i totaldistansen.
+
 `scripts/compute_route_distances.py` fyller inn manglende `distance_km` på eksisterende
 ruter. `scripts/compute_train_distance.py` estimerer togavstand via OSM-jernbanedata
 (krever `osmnx`).
 
-Tog-, bil- og bussruter lagres i `_data/route_paths.yml` når de legges til.
-Bil og buss bruker kjøreruter fra OSRM; disse er estimater, ikke nødvendigvis den
-faktiske reiseruten. Bil- og bussruter lagres separat for hver kjøreretning.
+Tog-, bil-, buss- og scooterruter lagres i `_data/route_paths.yml` når de legges til.
+Bil, buss og scooter bruker kjøreruter fra OSRM; disse er estimater, ikke nødvendigvis den
+faktiske reiseruten. Kjøreruter lagres separat for hver kjøreretning.
 Fly- og båtruter tegnes lokalt som geodetiske linjer når ingen egne rutepunkter er
 angitt. Kartet kontakter ikke en rutetjeneste ved visning, men selve kartlaget
 krever fortsatt nett.
 
-For å hente manglende bil- og bussruter på nytt (krever nett):
+For å hente manglende bil-, buss- og scooterruter på nytt (krever nett):
 
 ```bash
 python3 scripts/cache_road_routes.py

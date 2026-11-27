@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Save missing car and bus route geometry for the static map."""
+"""Save missing car, bus, and scooter route geometry for the static map."""
 
 import argparse
 from pathlib import Path

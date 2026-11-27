@@ -190,6 +190,13 @@ locations:
     lat: 34.6793
     lng: 135.1783
 
+  - id: himeji
+    label: Himeji
+    weeks: [5]
+    country: Japan
+    lat: 34.8154
+    lng: 134.6855
+
   - id: hiroshima
     label: Hiroshima
     weeks: [5]
@@ -302,12 +309,59 @@ locations:
 
   - id: phu-quoc
     label: Phú Quốc
-    weeks: [8]
+    weeks: [8,9]
     country: Vietnam
     lat: 10.1727
     lng: 103.9922
 
 
+
+
+
+  - id: ha-tien
+    label: Ha Tien
+    weeks: [9]
+    country: Vietnam
+    lat: 10.3807
+    lng: 104.4871
+
+  - id: kampot
+    label: Kampot
+    weeks: [9]
+    country: Kambodsja
+    lat: 10.600925184769
+    lng: 104.17026836507
+
+  - id: traeuy-kaoh
+    label: Traeuy Kaoh
+    country: 
+    ghost: true
+    lat: 10.5694
+    lng: 104.1897
+
+
+
+  - id: koun-satv
+    label: Koun Satv
+    weeks: [9]
+    country: Kambodsja
+    lat: 10.5911
+    lng: 104.3263
+
+  - id: koh-rong
+    label: Koh rong
+    weeks: [9]
+    country: Kambodsja
+    lat: 10.7157
+    lng: 103.2473
+
+  - id: dummy
+    label: Dummy
+    weeks: [9]
+    country: 
+    ghost: true
+    lat: 10.5851
+    lng: 104.2067
 
 routes:
 
@@ -581,4 +635,40 @@ routes:
     to: phu-quoc
     mode: "Fly"
     distance_km: 3774.9
+
+  - from: phu-quoc
+    to: ha-tien
+    mode: "Båt"
+    distance_km: 58.9
+
+  - from: ha-tien
+    to: kampot
+    mode: "Bil"
+    distance_km: 50.9
+
+
+
+
+  - from: kampot
+    to: koh-rong
+    mode: "Båt"
+    points:
+      - [10.600925184769, 104.17026836507]
+      - [10.410877106330124, 103.51028810021035]
+      - [10.7157, 103.2473]
+
+  - from: traeuy-kaoh
+    to: dummy
+    mode: "Scooter"
+    distance_km: 14.7
+
+  - from: dummy
+    to: koun-satv
+    mode: "Scooter"
+    distance_km: 17.3
+
+  - from: koun-satv
+    to: dummy
+    mode: "Scooter"
+    distance_km: 17.3
 

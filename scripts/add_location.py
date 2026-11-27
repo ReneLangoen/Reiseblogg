@@ -435,7 +435,7 @@ def haversine(lat1, lon1, lat2, lon2):
 
 def _is_road_mode(mode: str) -> bool:
     mode_l = (mode or "").lower()
-    return any(kind in mode_l for kind in ("bil", "car", "bus"))
+    return any(kind in mode_l for kind in ("bil", "car", "bus", "scooter"))
 
 
 def road_route(origin, destination):
