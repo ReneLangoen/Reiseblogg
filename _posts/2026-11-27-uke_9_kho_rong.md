@@ -265,7 +265,7 @@ images:
 
   - id: saltmarker-utenfor-kampot
     src: "/pictures/week-9/saltmarker_utenfor_kampot.jpeg"
-    caption: "Saltmarker utenfor kampot"
+    caption: "Saltfeltene utenfor kampot"
     city: "Kampot"
     country: "Kambodsja"
 
@@ -331,7 +331,7 @@ images:
 
   - id: bare-fint-vaer-pa-koh-rong
     src: "/pictures/week-9/bare_fint_v%C3%A6r_pa%CC%8A_Koh_rong.JPG"
-    caption: "Bare fint vær på Koh rong"
+    caption: "Bare fint vær på Koh Rong"
     city: "Koh Rong"
     country: "Kambodsja"
 
@@ -355,7 +355,7 @@ images:
 
   - id: tropestemning-pa-coconut-beach
     src: "/pictures/week-9/tropestemning_pa%CC%8A_Coconut_beach.jpeg"
-    caption: "Tropestemning på Coconut beach"
+    caption: "Tropestemning på Kokosnøttstranden"
     city: "Koh Rong"
     country: "Kambodsja"
 
