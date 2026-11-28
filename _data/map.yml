@@ -341,7 +341,7 @@ locations:
 
   - id: traeuy-kaoh
     label: Traeuy Kaoh
-    country: Kambodsja
+    country:
     ghost: true
     lat: 10.5694
     lng: 104.1897
