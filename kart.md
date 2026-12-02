@@ -401,8 +401,8 @@ permalink: /kart/
           })
           .filter(distance => typeof distance === 'number' && Number.isFinite(distance) && distance >= 0);
         const walkingDistanceKm = reportedWalkingDistances.reduce((sum, distance) => sum + distance, 0);
-        const totalDistance = distances.reduce((s, x) => s + x.d, 0) + walkingDistanceKm;
-        summary.totalDistanceKm = totalDistance;
+        const totalDistanceKm = distances.reduce((s, x) => s + x.d, 0) + walkingDistanceKm;
+        summary.totalDistanceKm = totalDistanceKm;
 
         // bounding box and centroid
         if (locations.length) {
@@ -474,10 +474,13 @@ permalink: /kart/
         pairs.push(['Antall land', String(antalLand)]);
         pairs.push(['Antall byer', String(antalByer)]);
         modesToShow.forEach(m => {
+          const modeLabel = m.toLowerCase();
           if (m === 'Båt') {
-            pairs.push([`Distanse ${m}`, `${nbFmt.format(roundWhole(modeSums[m] / 1.852))} nautiske mil`]);
+            const boatDistanceKm = modeSums[m];
+            const boatDistanceNmi = boatDistanceKm / 1.852;
+            pairs.push([`Distanse ${modeLabel}`, `${nf(boatDistanceKm)} km = ${nbFmt.format(roundWhole(boatDistanceNmi))} nmi`]);
           } else {
-            pairs.push([`Distanse ${m}`, `${nf(modeSums[m])} km`]);
+            pairs.push([`Distanse ${modeLabel}`, `${nf(modeSums[m])} km`]);
           }
         });
         if (reportedWalkingDistances.length) {

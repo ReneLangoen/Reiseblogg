@@ -386,7 +386,7 @@ locations:
 
   - id: siem-reap
     label: Siem Reap
-    weeks: [10]
+    weeks: [10, 11]
     country: Kambodsja
     lat: 13.3618
     lng: 103.8590
@@ -405,7 +405,7 @@ locations:
 
   - id: angkor
     label: Angkor
-    weeks: [10]
+    weeks: [10, 11]
     country: Kambodsja
     lat: 13.4125
     lng: 103.8666
