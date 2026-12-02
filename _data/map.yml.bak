@@ -341,7 +341,7 @@ locations:
 
   - id: traeuy-kaoh
     label: Traeuy Kaoh
-    country: 
+    country:
     ghost: true
     lat: 10.5694
     lng: 104.1897
@@ -387,9 +387,29 @@ locations:
   - id: siem-reap
     label: Siem Reap
     weeks: [10]
-    country: Cambodia
+    country: Kambodsja
     lat: 13.3618
     lng: 103.8590
+
+  - id: siem-reap-scooter-stop-1
+    label: Scooter waypoint 1
+    ghost: true
+    lat: 13.435075065803675
+    lng: 103.89509777730336
+
+  - id: siem-reap-scooter-stop-2
+    label: Scooter waypoint 2
+    ghost: true
+    lat: 13.44835799232723
+    lng: 103.85923913619733
+
+  - id: angkor
+    label: Angkor
+    weeks: [10]
+    country: Kambodsja
+    lat: 13.4125
+    lng: 103.8666
+
 
   - id: hanoi
     label: Hanoi
@@ -397,6 +417,21 @@ locations:
     country: Vietnam
     lat: 21.0283
     lng: 105.8540
+
+  - id: kampong-phluk
+    label: Kampong Phluk
+    weeks: [11]
+    country: Kambodsja
+    lat: 13.2112
+    lng: 103.9739
+
+
+  - id: choeung-ek
+    label: Choeung Ek
+    weeks: [11]
+    country: Cambodia
+    lat: 11.4839
+    lng: 104.8952
 
 routes:
 
@@ -731,4 +766,39 @@ routes:
     to: siem-reap
     mode: "Buss"
     distance_km: 313.9
+
+  - from: siem-reap
+    to: hanoi
+    mode: "Fly"
+    distance_km: 878.4
+
+  - from: siem-reap
+    to: kampong-phluk
+    mode: "Buss"
+    distance_km: 30.5
+
+  - from: kampong-phluk
+    to: siem-reap
+    mode: "Buss"
+    distance_km: 30.8
+
+  - from: siem-reap
+    to: siem-reap-scooter-stop-1
+    mode: "Scooter"
+    distance_km: 12.4
+
+  - from: siem-reap-scooter-stop-1
+    to: siem-reap-scooter-stop-2
+    mode: "Scooter"
+    distance_km: 6.3
+
+  - from: siem-reap-scooter-stop-2
+    to: siem-reap
+    mode: "Scooter"
+    distance_km: 10.6
+
+  - from: phnom-penh
+    to: choeung-ek
+    mode: "Bil"
+    distance_km: 15.8
 

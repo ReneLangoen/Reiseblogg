@@ -374,8 +374,8 @@ locations:
     label: Phnom Penh
     weeks: [10]
     country: Kambodsja
-    lat: 11.5730
-    lng: 104.8578
+    lat: 11.574262036343702
+    lng: 104.92704086309443
 
   - id: sihanoukville
     label: Sihanoukville
@@ -391,12 +391,47 @@ locations:
     lat: 13.3618
     lng: 103.8590
 
+  - id: siem-reap-scooter-stop-1
+    label: Scooter waypoint 1
+    ghost: true
+    lat: 13.435075065803675
+    lng: 103.89509777730336
+
+  - id: siem-reap-scooter-stop-2
+    label: Scooter waypoint 2
+    ghost: true
+    lat: 13.44835799232723
+    lng: 103.85923913619733
+
+  - id: angkor
+    label: Angkor
+    weeks: [10]
+    country: Kambodsja
+    lat: 13.4125
+    lng: 103.8666
+
+
   - id: hanoi
     label: Hanoi
     weeks: [11]
     country: Vietnam
     lat: 21.0283
     lng: 105.8540
+
+  - id: kampong-phluk
+    label: Kampong Phluk
+    weeks: [11]
+    country: Kambodsja
+    lat: 13.2112
+    lng: 103.9739
+
+
+  - id: choeung-ek
+    label: Choeung Ek
+    weeks: [10]
+    country: Kambodsja
+    lat: 11.4839
+    lng: 104.8952
 
 routes:
 
@@ -725,15 +760,50 @@ routes:
   - from: sihanoukville
     to: phnom-penh
     mode: "Buss"
-    distance_km: 204.9
+    distance_km: 213.2
 
   - from: phnom-penh
     to: siem-reap
     mode: "Buss"
-    distance_km: 313.9
+    distance_km: 312.2
 
   - from: siem-reap
     to: hanoi
     mode: "Fly"
     distance_km: 878.4
+
+  - from: siem-reap
+    to: kampong-phluk
+    mode: "Buss"
+    distance_km: 30.5
+
+  - from: kampong-phluk
+    to: siem-reap
+    mode: "Buss"
+    distance_km: 30.8
+
+  - from: siem-reap
+    to: siem-reap-scooter-stop-1
+    mode: "Scooter"
+    distance_km: 12.4
+
+  - from: siem-reap-scooter-stop-1
+    to: siem-reap-scooter-stop-2
+    mode: "Scooter"
+    distance_km: 6.3
+
+  - from: siem-reap-scooter-stop-2
+    to: siem-reap
+    mode: "Scooter"
+    distance_km: 10.6
+
+  - from: phnom-penh
+    to: choeung-ek
+    mode: "Bil"
+    distance_km: 15.2
+
+  - from: choeung-ek
+    to: phnom-penh
+    mode: "Bil"
+    distance_km: 15.3
 
