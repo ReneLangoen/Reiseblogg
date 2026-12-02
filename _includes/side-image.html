@@ -6,7 +6,7 @@
 <figure class="side-image">
   <img src="{{ image_src | relative_url }}" alt="{{ image_alt }}">
   {% if image_caption %}
-    <figcaption>{{ image_caption }}</figcaption>
+    <figcaption>{{ image_caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>
   {% endif %}
 </figure>
 {% endif %}

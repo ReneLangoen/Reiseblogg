@@ -145,8 +145,8 @@ document.addEventListener('DOMContentLoaded', () => {
     document.dispatchEvent(new CustomEvent('gallery:select-week', { detail: { week: imgEl.dataset.week } }));
     lbImage.src = imgEl.dataset.src || imgEl.src;
     lbImage.alt = imgEl.alt || '';
-    const cap = imgEl.closest('figure')?.querySelector('figcaption')?.innerText || '';
-    lbCaption.textContent = cap;
+    const caption = imgEl.closest('figure')?.querySelector('figcaption');
+    lbCaption.replaceChildren(...Array.from(caption?.childNodes || [], node => node.cloneNode(true)));
     // metadata from data attributes
     const city = imgEl.dataset.city || '';
     const country = imgEl.dataset.country || '';
