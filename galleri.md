@@ -32,7 +32,7 @@ Bilder fra reisen, gruppert etter uke og sortert med eldste bilder øverst. Sort
            data-city="{{ photo.city | default: post.location | split: "," | first | strip }}"
            data-country="{{ photo.country | default: post.location | split: "," | last | strip }}"
            data-week="{{ gallery_week | escape }}" data-week-number="{{ gallery_week_number | escape }}">
-      <figcaption>{{ photo.caption }}</figcaption>
+      <figcaption>{{ photo.caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>
     </figure>
     {% endfor %}
   </div>
