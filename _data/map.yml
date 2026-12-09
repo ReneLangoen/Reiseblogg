@@ -319,7 +319,7 @@ locations:
 
 
   - id: ha-tien
-    label: Ha Tien
+    label: Hà Tiên 
     weeks: [9]
     country: Vietnam
     lat: 10.3807
@@ -412,7 +412,7 @@ locations:
 
 
   - id: hanoi
-    label: Hanoi
+    label: Hà Nội
     weeks: [11]
     country: Vietnam
     lat: 21.0283
@@ -469,6 +469,13 @@ locations:
     ghost: true
     lat: 20.7400
     lng: 107.0310
+
+  - id: tam-coc
+    label: Tam Cốc
+    weeks: [12]
+    country: Vietnam
+    lat: 20.2151
+    lng: 105.9350
 
 routes:
 
@@ -883,4 +890,9 @@ routes:
     to: dummy-hanoi
     mode: "Båt"
     distance_km: 1.9
+
+  - from: dummy-hanoi
+    to: tam-coc
+    mode: "Buss"
+    distance_km: 150.8
 

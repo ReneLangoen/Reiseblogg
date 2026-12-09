@@ -470,6 +470,13 @@ locations:
     lat: 20.7400
     lng: 107.0310
 
+  - id: tam-coc
+    label: Tam Coc
+    weeks: [11]
+    country: Vietnam
+    lat: 20.2151
+    lng: 105.9350
+
 routes:
 
   - from: bergen
@@ -878,4 +885,9 @@ routes:
     to: dummy-hanoi-boat-stop
     mode: "Buss"
     distance_km: 9.2
+
+  - from: dummy-hanoi-boat-stop
+    to: dummy-hanoi
+    mode: "Båt"
+    distance_km: 1.9
 
