@@ -454,6 +454,22 @@ locations:
     lat: 11.4839
     lng: 104.8952
 
+  - id: north-pier
+    label: north pier
+    weeks: [11]
+    country:
+    ghost: true
+    lat: 20.8590
+    lng: 106.9820
+
+  - id: almost-cat-ba
+    label: almost cat ba
+    weeks: [11]
+    country: 
+    ghost: true
+    lat: 20.7400
+    lng: 107.0310
+
 routes:
 
   - from: bergen
@@ -842,4 +858,29 @@ routes:
     to: phnom-penh
     mode: "Bil"
     distance_km: 15.3
+
+  - from: cat-ba
+    to: north-pier
+    mode: "Scooter"
+    distance_km: 11.4
+
+  - from: north-pier
+    to: almost-cat-ba
+    mode: "Scooter"
+    distance_km: 18.0
+
+  - from: almost-cat-ba
+    to: cat-ba
+    mode: "Scooter"
+    distance_km: 12.1
+
+  - from: cat-ba
+    to: dummy-hanoi-boat-stop
+    mode: "Buss"
+    distance_km: 9.2
+
+  - from: dummy-hanoi-boat-stop
+    to: dummy-hanoi
+    mode: "Båt"
+    distance_km: 1.9
 
