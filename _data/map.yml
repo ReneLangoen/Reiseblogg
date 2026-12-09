@@ -418,6 +418,27 @@ locations:
     lat: 21.0283
     lng: 105.8540
 
+  - id: dummy-hanoi
+    label: dummy
+    country: ""
+    ghost: true
+    lat: 20.806809309052543
+    lng: 106.90186924011851
+
+  - id: dummy-hanoi-boat-stop
+    label: dummy
+    country: ""
+    ghost: true
+    lat: 20.803989139953163
+    lng: 106.92000341228163
+
+  - id: cat-ba
+    label: Cát Bà
+    weeks: [11]
+    country: Vietnam
+    lat: 20.78639468017805
+    lng: 106.97679201416241
+
   - id: kampong-phluk
     label: Kampong Phluk
     weeks: [11]
@@ -771,6 +792,21 @@ routes:
     to: hanoi
     mode: "Fly"
     distance_km: 878.4
+
+  - from: hanoi
+    to: dummy-hanoi
+    mode: "Buss"
+    distance_km: 126.5
+
+  - from: dummy-hanoi
+    to: dummy-hanoi-boat-stop
+    mode: "Båt"
+    distance_km: 1.9
+
+  - from: dummy-hanoi-boat-stop
+    to: cat-ba
+    mode: "Buss"
+    distance_km: 9.2
 
   - from: siem-reap
     to: kampong-phluk
