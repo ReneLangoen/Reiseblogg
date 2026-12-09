@@ -4,7 +4,7 @@ description: "Vi ble minst fem dager lenger enn planlagt på Phú Quốc. En gre
 location: "Phnom Penh, Kambodsja"
 tags: [uke 9, Vietnam, Phú Quốc, Kambodsja, Kampot, Kho Rong, tropisk, øyliv]
 week_label: "Uke 9"
-walking_distance_km: "51,1"
+walking_distance_km: "70,7"
 
 images:
   - id: solnedgang-i-siambukten

@@ -4,7 +4,7 @@ description: "Bobillivet, Ukaifiske og flåtefestival. "
 location: "Tokyo, Japan"
 tags: [uke 3, Japan, bobil, Ukaifiske, flåtefestival]
 week_label: "Uke 3"
-walking_distance_km: "61,7"
+walking_distance_km: "69,3"
 images:
   - id: sjhund
     src: "/pictures/week-3/sj%C3%B8hund.jpeg"

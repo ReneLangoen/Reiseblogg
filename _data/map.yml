@@ -411,6 +411,21 @@ locations:
     lng: 103.8666
 
 
+  - id: kampong-phluk
+    label: Kampong Phluk
+    weeks: [11]
+    country: Kambodsja
+    lat: 13.2112
+    lng: 103.9739
+
+  - id: choeung-ek
+    label: Choeung Ek
+    weeks: [10]
+    country: Kambodsja
+    lat: 11.4839
+    lng: 104.8952
+
+
   - id: hanoi
     label: Hà Nội
     weeks: [11]
@@ -434,25 +449,10 @@ locations:
 
   - id: cat-ba
     label: Cát Bà
-    weeks: [11]
+    weeks: [11, 12]
     country: Vietnam
     lat: 20.78639468017805
     lng: 106.97679201416241
-
-  - id: kampong-phluk
-    label: Kampong Phluk
-    weeks: [11]
-    country: Kambodsja
-    lat: 13.2112
-    lng: 103.9739
-
-
-  - id: choeung-ek
-    label: Choeung Ek
-    weeks: [10]
-    country: Kambodsja
-    lat: 11.4839
-    lng: 104.8952
 
   - id: north-pier
     label: north pier
