@@ -493,9 +493,9 @@ locations:
     lng: 105.9682
 
   - id: cebu-city
-    label: Cebu-city
+    label: Cebu City
     weeks: [12]
-    country: Philippines
+    country: Filippinene
     lat: 10.2935
     lng: 123.9018
 
