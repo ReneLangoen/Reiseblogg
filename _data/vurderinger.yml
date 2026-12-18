@@ -1,0 +1,40 @@
+- country: Japan
+  flag: "🇯🇵"
+  summary: "Testinnhold for å prøve ut hvordan en landvurdering vises."
+  score: 5
+  tags:
+    - tropeferie
+    - bytur
+    - historiske steder
+    - natur
+  days: 14
+  cities: 8
+  test: true
+  categories:
+    - name: Total
+      score: 5
+      comment: "Eksempelkommentar for totalvurderingen."
+    - name: Aktiviteter
+      score: 5
+      comment: "Eksempelkommentar om aktiviteter."
+    - name: Trafikk og framkommelighet
+      score: 4
+      comment: "Eksempelkommentar om trafikk og framkommelighet."
+    - name: Prisgunstighet
+      score: 4
+      comment: "Eksempelkommentar om prisnivå."
+    - name: Trygghetsfølelse
+      score: 5
+      comment: "Eksempelkommentar om trygghetsfølelse."
+    - name: Renslighet
+      score: 5
+      comment: "Eksempelkommentar om renslighet."
+    - name: Gjestfrihet
+      score: 4
+      comment: "Eksempelkommentar om gjestfrihet."
+    - name: Inntrykk
+      score: 5
+      comment: "Eksempelkommentar om helhetsinntrykket."
+    - name: Infrastruktur
+      score: 5
+      comment: "Eksempelkommentar om infrastruktur."

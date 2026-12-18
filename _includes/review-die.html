@@ -1,0 +1,16 @@
+{% if include.score %}
+  {% assign dice_score = include.score | plus: 0 %}
+  <span class="review-die" role="img" aria-label="Terningkast {{ dice_score }} av 6">
+    {% case dice_score %}
+      {% when 1 %}⚀
+      {% when 2 %}⚁
+      {% when 3 %}⚂
+      {% when 4 %}⚃
+      {% when 5 %}⚄
+      {% when 6 %}⚅
+      {% else %}–
+    {% endcase %}
+  </span>
+{% else %}
+  <span class="review-die" aria-label="Score mangler">–</span>
+{% endif %}
