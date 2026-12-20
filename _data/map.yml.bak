@@ -319,7 +319,7 @@ locations:
 
 
   - id: ha-tien
-    label: Ha Tien
+    label: Hà Tiên 
     weeks: [9]
     country: Vietnam
     lat: 10.3807
@@ -411,8 +411,23 @@ locations:
     lng: 103.8666
 
 
+  - id: kampong-phluk
+    label: Kampong Phluk
+    weeks: [11]
+    country: Kambodsja
+    lat: 13.2112
+    lng: 103.9739
+
+  - id: choeung-ek
+    label: Choeung Ek
+    weeks: [10]
+    country: Kambodsja
+    lat: 11.4839
+    lng: 104.8952
+
+
   - id: hanoi
-    label: Hanoi
+    label: Hà Nội
     weeks: [11]
     country: Vietnam
     lat: 21.0283
@@ -434,25 +449,10 @@ locations:
 
   - id: cat-ba
     label: Cát Bà
-    weeks: [11]
+    weeks: [11, 12]
     country: Vietnam
     lat: 20.78639468017805
     lng: 106.97679201416241
-
-  - id: kampong-phluk
-    label: Kampong Phluk
-    weeks: [11]
-    country: Kambodsja
-    lat: 13.2112
-    lng: 103.9739
-
-
-  - id: choeung-ek
-    label: Choeung Ek
-    weeks: [10]
-    country: Kambodsja
-    lat: 11.4839
-    lng: 104.8952
 
   - id: north-pier
     label: north pier
@@ -471,11 +471,33 @@ locations:
     lng: 107.0310
 
   - id: tam-coc
-    label: Tam Coc
-    weeks: [11]
+    label: Tam Cốc
+    weeks: [12]
     country: Vietnam
-    lat: 20.2151
-    lng: 105.9350
+    lat: 20.21912870219181
+    lng: 105.9208596731656
+
+  - id: trang-an
+    label: Tràng An
+    weeks: [12]
+    country: Vietnam
+    lat: 20.253909203572366
+    lng: 105.91830126786562
+
+  - id: dummy-ninh-binh
+    label: dummy-ninh-binh
+    weeks: [12]
+    country:
+    ghost: true
+    lat: 20.2453
+    lng: 105.9682
+
+  - id: cebu-city
+    label: Cebu-city
+    weeks: [12]
+    country: Philippines
+    lat: 10.2935
+    lng: 123.9018
 
 routes:
 
@@ -890,4 +912,36 @@ routes:
     to: dummy-hanoi
     mode: "Båt"
     distance_km: 1.9
+
+
+
+  - from: dummy-hanoi
+    to: tam-coc
+    mode: "Buss"
+    distance_km: 152.7
+
+  - from: tam-coc
+    to: trang-an
+    mode: "Scooter"
+    distance_km: 12.3
+
+  - from: trang-an
+    to: dummy-ninh-binh
+    mode: "Scooter"
+    distance_km: 7.5
+
+  - from: dummy-ninh-binh
+    to: tam-coc
+    mode: "Scooter"
+    distance_km: 8.8
+
+  - from: dummy-hanoi
+    to: tam-coc
+    mode: "Buss"
+    distance_km: 152.7
+
+  - from: tam-coc
+    to: hanoi
+    mode: "Buss"
+    distance_km: 102.8
 
