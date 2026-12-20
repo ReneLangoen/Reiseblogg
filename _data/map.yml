@@ -428,7 +428,7 @@ locations:
 
   - id: hanoi
     label: Hà Nội
-    weeks: [11]
+    weeks: [11, 12]
     country: Vietnam
     lat: 21.0283
     lng: 105.8540
@@ -474,8 +474,30 @@ locations:
     label: Tam Cốc
     weeks: [12]
     country: Vietnam
-    lat: 20.2151
-    lng: 105.9350
+    lat: 20.21912870219181
+    lng: 105.9208596731656
+
+  - id: trang-an
+    label: Tràng An
+    weeks: [12]
+    country: Vietnam
+    lat: 20.253909203572366
+    lng: 105.91830126786562
+
+  - id: dummy-ninh-binh
+    label: dummy-ninh-binh
+    weeks: [12]
+    country:
+    ghost: true
+    lat: 20.2453
+    lng: 105.9682
+
+  - id: cebu-city
+    label: Cebu City
+    weeks: [12]
+    country: Filippinene
+    lat: 10.2935
+    lng: 123.9018
 
 routes:
 
@@ -891,8 +913,40 @@ routes:
     mode: "Båt"
     distance_km: 1.9
 
+
+
   - from: dummy-hanoi
     to: tam-coc
     mode: "Buss"
-    distance_km: 150.8
+    distance_km: 152.7
+
+  - from: tam-coc
+    to: trang-an
+    mode: "Scooter"
+    distance_km: 12.3
+
+  - from: trang-an
+    to: dummy-ninh-binh
+    mode: "Scooter"
+    distance_km: 7.5
+
+  - from: dummy-ninh-binh
+    to: tam-coc
+    mode: "Scooter"
+    distance_km: 8.8
+
+  - from: dummy-hanoi
+    to: tam-coc
+    mode: "Buss"
+    distance_km: 152.7
+
+  - from: tam-coc
+    to: hanoi
+    mode: "Buss"
+    distance_km: 102.8
+
+  - from: hanoi
+    to: cebu-city
+    mode: "Fly"
+    distance_km: 2267.8
 
