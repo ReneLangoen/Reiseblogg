@@ -46,6 +46,11 @@ permalink: /kart/
       scrollWheelZoom: false
     }).setView([22, 120], 4);
 
+    map.createPane('routePane');
+    map.getPane('routePane').style.zIndex = 450;
+    map.createPane('weekNodePane');
+    map.getPane('weekNodePane').style.zIndex = 620;
+
     const modeColors = {
       Fly: '#1f78b4',
       Tog: '#e31a1c',
@@ -214,7 +219,8 @@ permalink: /kart/
       const poly = L.polyline(linePoints, {
         color: route.color || modeColors[route.mode] || '#4f7d76',
         weight: 3,
-        opacity: 0.8
+        opacity: 0.8,
+        pane: 'routePane'
       }).addTo(map);
 
       const displayDist = (typeof route.distance_km === 'number' && isFinite(route.distance_km)) ? route.distance_km : routeDist;
@@ -264,6 +270,9 @@ permalink: /kart/
       renderRoute(route);
     }
 
+    const locationMarkerLayer = L.layerGroup().addTo(map);
+    const locationMarkers = [];
+
     visibleLocations.forEach((loc, vindex) => {
       // find index among all locations (for home detection) and among visible (for week numbering)
       const indexAll = allLocations.findIndex(l => l.id === loc.id);
@@ -296,8 +305,9 @@ permalink: /kart/
 
       const marker = L.marker([loc.lat, loc.lng], {
         icon: markerIcon,
-        riseOnHover: true
-      }).addTo(map);
+        riseOnHover: true,
+        pane: 'weekNodePane'
+      });
 
       marker.bindTooltip(`${labelText}<br>Uke ${weekLabel}<br>Trykk for å se bilder`, {
         direction: 'top',
@@ -306,7 +316,83 @@ permalink: /kart/
       const galleryUrl = new URL("{{ '/galleri/' | relative_url }}", window.location.origin);
       galleryUrl.searchParams.set('city', labelText);
       marker.bindPopup(`<strong>${labelText}</strong><br>Uke ${weekLabel}<br><a href="${galleryUrl.pathname}${galleryUrl.search}">Se bildene fra ${labelText}</a>`);
+      locationMarkers.push({ location: loc, marker, labelText, weekLabel });
     });
+
+    function renderLocationMarkers() {
+      locationMarkerLayer.clearLayers();
+      const zoom = map.getZoom();
+      const projected = locationMarkers.map(item => map.project(item.marker.getLatLng(), zoom));
+      const parents = locationMarkers.map((_, index) => index);
+      const find = index => {
+        while (parents[index] !== index) {
+          parents[index] = parents[parents[index]];
+          index = parents[index];
+        }
+        return index;
+      };
+      const join = (a, b) => {
+        const rootA = find(a);
+        const rootB = find(b);
+        if (rootA !== rootB) parents[rootB] = rootA;
+      };
+      const clusterRadius = 48;
+      const clusterRadiusSquared = clusterRadius * clusterRadius;
+
+      for (let i = 0; i < projected.length; i++) {
+        for (let j = i + 1; j < projected.length; j++) {
+          const dx = projected[i].x - projected[j].x;
+          const dy = projected[i].y - projected[j].y;
+          if (dx * dx + dy * dy <= clusterRadiusSquared) join(i, j);
+        }
+      }
+
+      const groups = new Map();
+      locationMarkers.forEach((item, index) => {
+        const root = find(index);
+        if (!groups.has(root)) groups.set(root, []);
+        groups.get(root).push({ ...item, point: projected[index] });
+      });
+
+      groups.forEach(members => {
+        if (members.length === 1) {
+          locationMarkerLayer.addLayer(members[0].marker);
+          return;
+        }
+
+        const weekLabels = [...new Set(members.flatMap(member => member.weekLabel.split(',').map(week => week.trim())))]
+          .sort((a, b) => Number(a) - Number(b));
+        const weekLabel = weekLabels.join(', ');
+        const center = L.point(
+          members.reduce((sum, member) => sum + member.point.x, 0) / members.length,
+          members.reduce((sum, member) => sum + member.point.y, 0) / members.length
+        );
+        const clusterIcon = L.divIcon({
+          className: 'map-cluster-wrapper',
+          html: `<span class="map-cluster">${weekLabel}</span>`,
+          iconSize: null
+        });
+        const cluster = L.marker(map.unproject(center, zoom), {
+          icon: clusterIcon,
+          pane: 'weekNodePane'
+        });
+        const names = members.map(member => member.labelText).join(', ');
+        cluster.bindTooltip(`${names}<br>Uke ${weekLabel}<br>Trykk for å zoome inn`, {
+          direction: 'top'
+        });
+        cluster.on('click', () => {
+          const bounds = L.latLngBounds(members.map(member => member.marker.getLatLng()));
+          map.fitBounds(bounds, {
+            padding: [40, 40],
+            maxZoom: Math.min(18, map.getZoom() + 3)
+          });
+        });
+        locationMarkerLayer.addLayer(cluster);
+      });
+    }
+
+    renderLocationMarkers();
+    map.on('zoomend', renderLocationMarkers);
 
   });
 </script>

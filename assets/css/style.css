@@ -742,6 +742,35 @@ h3 { font-size: 1.25rem; }
   border: none;
 }
 
+.map-cluster-wrapper {
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent;
+  border: none;
+}
+
+.map-cluster {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  min-height: 30px;
+  padding: 0 8px;
+  transform: translate(-50%, -50%);
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+}
+
 .map-marker {
   display: inline-flex;
   align-items: center;
