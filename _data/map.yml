@@ -428,7 +428,7 @@ locations:
 
   - id: hanoi
     label: Hà Nội
-    weeks: [11, 12]
+    weeks: [11, 12, 13]
     country: Vietnam
     lat: 21.0283
     lng: 105.8540
@@ -494,10 +494,59 @@ locations:
 
   - id: cebu-city
     label: Cebu City
-    weeks: [12]
+    weeks: [13]
     country: Filippinene
     lat: 10.2935
     lng: 123.9018
+
+  - id: tubigon
+    label: Tubigon
+    weeks: [13]
+    country: Filippinene
+    lat: 9.9515287
+    lng: 123.9618897
+
+  - id: alona-panglao
+    label: Panglao
+    weeks: [13]
+    country: Filippinene
+    lat: 9.55057657216346
+    lng: 123.77186897091993
+
+  - id: tagbilaran
+    label: Tagbilaran
+    weeks: [13]
+    country: Philippines
+    lat: 9.6403
+    lng: 123.8560
+
+  - id: lazi
+    label: Lazi
+    weeks: [13]
+    country: Philippines
+    lat: 9.1284
+    lng: 123.6339
+
+  - id: san-juan
+    label: San Juan
+    weeks: [13, 14]
+    country: Philippines
+    lat: 9.1583523
+    lng: 123.4934406
+
+  - id: tambisan
+    label: Tambisan
+    country: Filippinene
+    ghost: true
+    lat: 9.204024140530832
+    lng: 123.46990596606219
+
+  - id: siquijor
+    label: Siquijor
+    weeks: [14]
+    country: Filippinene
+    lat: 9.2155864
+    lng: 123.5138212
 
 routes:
 
@@ -949,4 +998,50 @@ routes:
     to: cebu-city
     mode: "Fly"
     distance_km: 2267.8
+
+  - from: cebu-city
+    to: tubigon
+    mode: "Båt"
+    distance_km: 38.6
+
+  - from: tubigon
+    to: alona-panglao
+    mode: "Bil"
+    distance_km: 64.1
+
+  - from: alona-panglao
+    to: tagbilaran
+    mode: "Bil"
+    distance_km: 16.2
+
+  - from: tagbilaran
+    to: lazi
+    mode: "Båt"
+    distance_km: 88.8
+    points:
+      - [9.6403, 123.8560]
+      - [9.59131394308347, 123.64159852446286]
+      - [9.151592000801044, 123.72165207349641]
+      - [9.085527151724218, 123.65474164445344]
+      - [9.12336007352306, 123.63765313702191]
+
+  - from: lazi
+    to: san-juan
+    mode: "Scooter"
+    distance_km: 19.7
+
+  - from: san-juan
+    to: tambisan
+    mode: "Scooter"
+    distance_km: 7.0
+
+  - from: tambisan
+    to: siquijor
+    mode: "Scooter"
+    distance_km: 5.1
+
+  - from: siquijor
+    to: san-juan
+    mode: "Scooter"
+    distance_km: 7.3
 

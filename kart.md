@@ -6,7 +6,7 @@ permalink: /kart/
 
 <section class="page-intro">
   <h1>Reisekart</h1>
-  <p class="page-subtitle">Et visuelt kart over hvor vi har vært, og hvordan vi har reist mellom stedene.</p>
+  <p class="page-subtitle">Et visuelt kart over hvor vi har vært, og hvordan vi har reist mellom stedene. Tallene på kartet indikerer ukenummeret vi var det aktuelle stedet. </p>
 </section>
 
 <div class="map-wrapper">
@@ -367,9 +367,10 @@ permalink: /kart/
           members.reduce((sum, member) => sum + member.point.x, 0) / members.length,
           members.reduce((sum, member) => sum + member.point.y, 0) / members.length
         );
+        const clusterSize = 30 + 2 * Math.log2(members.length / 2);
         const clusterIcon = L.divIcon({
           className: 'map-cluster-wrapper',
-          html: `<span class="map-cluster">${weekLabel}</span>`,
+          html: `<span class="map-cluster" style="--cluster-size:${clusterSize}px">${weekLabel}</span>`,
           iconSize: null
         });
         const cluster = L.marker(map.unproject(center, zoom), {

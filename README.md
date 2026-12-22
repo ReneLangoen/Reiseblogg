@@ -74,6 +74,8 @@ Emoji kan skrives med GitHub-syntaks i innlegg, for eksempel `:disappointed:`.
 ## Kartdata (`_data/map.yml`)
 
 `kart.md` leser `site.data.map` og tegner kartet klient-side.
+Markører som ligger nær hverandre, grupperes etter zoomnivå. Gruppen plasseres i
+gjennomsnittet av markørenes posisjoner på kartet og blir større jo flere den inneholder.
 
 - `locations`: `id`, `label`, `lat`, `lng`, valgfritt `country`. `ghost: true` registrerer et
   sted i statistikken uten å vise det som markør på kartet.
