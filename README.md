@@ -26,6 +26,7 @@ Begge kjører med `_config_dev.yml` i tillegg til `_config.yml`, som fjerner `ba
 ```
 _posts/         Ukentlige innlegg (Markdown + frontmatter)
 _data/map.yml   Lokasjoner og ruter som driver kartsiden
+_data/vurderinger.yml  Personlige landvurderinger som vises på vurderingssiden
 _includes/      Delte HTML-fragmenter (header, footer)
 _layouts/       Sidemaler
 assets/         CSS/JS og delte bilder
@@ -115,6 +116,18 @@ python3 scripts/cache_road_routes.py
 
 Kommandoen beholder lagrede avstander og ruter, og rapporterer eventuelle feil.
 Legg både `_data/map.yml` og `_data/route_paths.yml` i git etter endringer.
+
+## Vurderinger
+
+`vurderinger.md` viser landvurderingene som ligger i `_data/vurderinger.yml`. Hvert land kan ha
+`country`, `summary`, `days`, `cities`, én generell `comment` og en liste `categories`.
+Flagget slås opp fra det norske landnavnet i `_data/landflagg.json`. Hvis et landnavn mangler,
+kan det legges til der med små bokstaver og flaggemoji.
+Bruk `positive` og `negative` til opptil tre stikkord hver; la feltene være tomme til de er
+klare. Hver kategori har `name` og valgfri `score` (terningkast 1–6). Totalscoren beregnes som
+gjennomsnittet av kategoriene som har score, avrundet til én desimal. Kategoriene kan blant
+annet være aktiviteter, trafikk og framkommelighet, prisgunstighet, renslighet, gjestfrihet,
+inntrykk og infrastruktur.
 
 ## Nyhetsbrev
 

@@ -1,0 +1,29 @@
+{% if include.score %}
+  {% assign dice_score = include.score | plus: 0 %}
+  {% if dice_score >= 1 and dice_score <= 6 %}
+    <svg class="review-die" viewBox="0 0 48 48" role="img" aria-label="Terningkast {{ dice_score }} av 6">
+      <rect x="1" y="1" width="46" height="46" rx="8" fill="#fff" stroke="currentColor" stroke-width="2"></rect>
+      <g fill="currentColor">
+        {% if dice_score >= 2 %}
+          <circle cx="13" cy="13" r="3.5"></circle>
+          <circle cx="35" cy="35" r="3.5"></circle>
+        {% endif %}
+        {% if dice_score >= 4 %}
+          <circle cx="35" cy="13" r="3.5"></circle>
+          <circle cx="13" cy="35" r="3.5"></circle>
+        {% endif %}
+        {% if dice_score == 6 %}
+          <circle cx="13" cy="24" r="3.5"></circle>
+          <circle cx="35" cy="24" r="3.5"></circle>
+        {% endif %}
+        {% if dice_score == 1 or dice_score == 3 or dice_score == 5 %}
+          <circle cx="24" cy="24" r="3.5"></circle>
+        {% endif %}
+      </g>
+    </svg>
+  {% else %}
+    <span class="review-die-missing">Ugyldig score: {{ include.score | escape }}</span>
+  {% endif %}
+{% else %}
+  <span class="review-die-missing" aria-label="Score mangler">–</span>
+{% endif %}

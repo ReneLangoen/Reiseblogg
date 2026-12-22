@@ -1,0 +1,102 @@
+- country: Japan
+  positive:
+    - "Alt er på stell"
+    - "Gjestfrihet"
+    - "Unikt landskap og land"
+  negative:
+    - "Uvante matvaner"
+    - "Litt for firkantet"
+  comment: ""
+  days: 36
+  cities: 37
+  categories:
+    - name: Inntrykk
+      score: 6
+    - name: Aktiviteter
+      score: 5
+    - name: Trafikk og framkommelighet
+      score: 6
+    - name: Prisgunstighet
+      score: 4
+    - name: Renslighet
+      score: 5
+    - name: Gjestfrihet
+      score: 6
+
+- country: Sør-Korea
+  positive:
+    - ""
+    - ""
+    - ""
+  negative:
+    - ""
+    - ""
+    - ""
+  comment: ""
+  days: 7
+  cities: 2
+  categories:
+    - name: Inntrykk
+      score: 5
+    - name: Aktiviteter
+      score: 5
+    - name: Trafikk og framkommelighet
+      score: 5
+    - name: Prisgunstighet
+      score: 2
+    - name: Renslighet
+      score: 5
+    - name: Gjestfrihet
+      score: 4
+
+- country: Vietnam
+  positive:
+    - ""
+    - ""
+    - ""
+  negative:
+    - ""
+    - ""
+    - ""
+  comment: ""
+  days: 22
+  cities: 6
+  categories:
+    - name: Inntrykk
+      score:
+    - name: Aktiviteter
+      score:
+    - name: Trafikk og framkommelighet
+      score:
+    - name: Prisgunstighet
+      score:
+    - name: Renslighet
+      score:
+    - name: Gjestfrihet
+      score:
+
+- country: Kambodsja
+  positive:
+    - ""
+    - ""
+    - ""
+  negative:
+    - ""
+    - ""
+    - ""
+  comment: ""
+  days: 13
+  cities: 10
+  categories:
+    - name: Inntrykk
+      score:
+    - name: Aktiviteter
+      score:
+    - name: Trafikk og framkommelighet
+      score:
+    - name: Prisgunstighet
+      score:
+    - name: Renslighet
+      score:
+    - name: Gjestfrihet
+      score:
