@@ -543,7 +543,7 @@ locations:
 
   - id: siquijor
     label: Siquijor
-    weeks: [14]
+    weeks: [13]
     country: Filippinene
     lat: 9.2155864
     lng: 123.5138212
