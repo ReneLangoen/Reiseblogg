@@ -493,7 +493,7 @@ locations:
     lng: 105.9682
 
   - id: cebu-city
-    label: Cebu City
+    label: Cebu-City
     weeks: [13]
     country: Filippinene
     lat: 10.2935
@@ -516,27 +516,27 @@ locations:
   - id: tagbilaran
     label: Tagbilaran
     weeks: [13]
-    country: Philippines
+    country: Filippinene
     lat: 9.6403
     lng: 123.8560
 
   - id: lazi
     label: Lazi
     weeks: [13]
-    country: Philippines
+    country: Filippinene
     lat: 9.1284
     lng: 123.6339
 
   - id: san-juan
     label: San Juan
     weeks: [13, 14]
-    country: Philippines
+    country: Filippinene
     lat: 9.1583523
     lng: 123.4934406
 
   - id: tambisan
     label: Tambisan
-    country: Filippinene
+    country: 
     ghost: true
     lat: 9.204024140530832
     lng: 123.46990596606219

@@ -25,13 +25,11 @@
 
 - country: Sør-Korea
   positive:
-    - ""
-    - ""
-    - ""
+    - "Kollektivtransport på nivå med Japan"
+    - "Seoul er en rå storby"
   negative:
-    - ""
-    - ""
-    - ""
+    - "Gale bussjåfører"
+    - "Dyrt for å være sørøst-asia"
   comment: ""
   days: 7
   cities: 2
@@ -63,17 +61,17 @@
   cities: 6
   categories:
     - name: Inntrykk
-      score:
+      score: 3
     - name: Aktiviteter
-      score:
+      score: 6
     - name: Trafikk og framkommelighet
-      score:
+      score: 2
     - name: Prisgunstighet
-      score:
+      score: 6
     - name: Renslighet
-      score:
+      score: 2
     - name: Gjestfrihet
-      score:
+      score: 2
 
 - country: Kambodsja
   positive:
@@ -89,14 +87,14 @@
   cities: 10
   categories:
     - name: Inntrykk
-      score:
+      score: 4
     - name: Aktiviteter
-      score:
+      score: 5
     - name: Trafikk og framkommelighet
-      score:
+      score: 3
     - name: Prisgunstighet
-      score:
+      score: 5
     - name: Renslighet
-      score:
+      score: 3
     - name: Gjestfrihet
-      score:
+      score: 4

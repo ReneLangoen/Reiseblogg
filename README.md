@@ -133,9 +133,10 @@ inntrykk og infrastruktur.
 
 ## Nyhetsbrev
 
-Påmeldingsskjemaet i footeren sender til en ekstern endpoint. Synkronisering mot
-abonnentlisten er et lokalt verktøy som ikke er en del av dette repoet — se
-`_private/README.md`.
+Påmeldingsskjemaet i footeren sender e-postadresser til en Google Apps Script-webapp,
+som lagrer dem i Google Sheets. Webappen må være distribuert med tilgang for alle
+og kjøres som eieren av regnearket. Selve skriptet og regnearket vedlikeholdes
+utenfor dette repoet.
 
 ## Feilsøking
 
