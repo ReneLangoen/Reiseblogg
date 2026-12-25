@@ -1,5 +1,5 @@
 ---
-title: "Uke 13: Skamtrøtte på jakt etter juleidyll"
+title: "Uke 13: Skamtrøtte på utkikk etter juleidyll"
 description: "Etter en altfor lang reisedag fra Vietnam ankom vi Filippinene skamtrøtte og på jakt etter et sted å feire jul. Det viste seg at tropeparadiset vi hadde sett for oss, lå en eller to fergeturer lenger unna."
 location: "Siquijor, Filippinene"
 tags: [uke 13, Vietnam, Hà Nội, Filippinene, Cebu, Panglao, Siquijor, skamtrøtt, tropeøy]
