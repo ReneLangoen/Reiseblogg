@@ -1,7 +1,7 @@
 {% if include.score %}
   {% assign dice_score = include.score | plus: 0 %}
   {% if dice_score >= 1 and dice_score <= 6 %}
-    <svg class="review-die" viewBox="0 0 48 48" role="img" aria-label="Terningkast {{ dice_score }} av 6">
+    <svg class="review-die" width="32" height="32" viewBox="0 0 48 48" role="img" aria-label="Terningkast {{ dice_score }} av 6">
       <rect x="1" y="1" width="46" height="46" rx="8" fill="#fff" stroke="currentColor" stroke-width="2"></rect>
       <g fill="currentColor">
         {% if dice_score >= 2 %}
