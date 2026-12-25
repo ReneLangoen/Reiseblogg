@@ -61,7 +61,7 @@ images:
 
   - id: helt-knekken-etter-a-ha-vaert-vaken-i-30-timer
     src: "/pictures/week-13/helt_knekken_etter_a%CC%8A_ha_v%C3%A6rt_va%CC%8Aken_i_30_timer.jpeg"
-    caption: "Helt knekken etter å ha vært våken i 30 timer"
+    caption: "Helt knekken etter å ha vært våken i 24 timer"
     city: "Panglao"
     country: "Filippinene"
 
@@ -127,7 +127,7 @@ images:
 
   - id: pa-bohol-bee-farm-under-oss-var-det-15-meter-rett-ned-en-klippe
     src: "/pictures/week-13/Pa%CC%8A_Bohol_Bee_farm_Under_oss_var_det_15_meter_rett_ned_en_klippe.jpeg"
-    caption: "På Bohol Bee farm. Under oss var det 15 meter rett ned en klippe"
+    caption: "På Bohol Bee Farm. Under oss var det 15 meter rett ned en klippe"
     city: "Panglao"
     country: "Filippinene"
 
@@ -243,13 +243,13 @@ images:
 
   - id: oyen-negros-i-bakgrunnen-med-vulkanen-cuernos-de-negros-pa-1862-meter
     src: "/pictures/week-13/%C3%98yen_Negros_i_bakgrunnen_med_vulkanen_Cuernos_de_Negros_pa%CC%8A_1862_meter.jpeg"
-    caption: "Øyen Negros i bakgrunnen med vulkanen Cuernos de Negros på 1862 meter"
+    caption: "Øyen Negros i bakgrunnen med vulkanen Cuernos de Negros (Negroshornet) på 1862 meter"
     city: "San Juan"
     country: "Filippinene"
 
   - id: border-collien-kayla-bor-ogsa-pa-homestayet
     src: "/pictures/week-13/Border_Collien_Kayla_bor_ogsa%CC%8A_pa%CC%8A_homestayet.jpeg"
-    caption: "Border Collien Kayla bor også i gjestehuset"
+    caption: "Border collien Kayla bor også i gjestehuset"
     city: "San Juan"
     country: "Filippinene"
 
@@ -280,7 +280,9 @@ Den opprinnelige planen da vi kom til Panglao var å finne et hyggelig lokalt st
 
 ## Til Siquijor for å feire jul 
 
-Etter mye leting på Panglao, og etter hvert litt lenger unna, endte vi på naboøyen Siquijor. Øyen er på størrelse med Osterøy og har litt over 100 000 innbyggere. Allerede på tuktukturen fra fergekaien til gjestehuset merket vi en helt annen atmosfære enn på Panglao, med et tydeligere lokalt preg, mindre synlige sosiale forskjeller og en langt mer avslappet stemning. Gjestehuset vi bor på drives av en ung belgisk familie, like utenfor landsbyen San Juan. Her er det en fin kombinasjon av lokalsamfunn, med park, kildebasseng og en flott kirke, samt mange veldig gode spisesteder og passe store gjestehus og hosteller. Filippinere er utrolig vennlige og imøtekommende og er lett å komme i prat med. Det er også det landet vi har besøkt med soleklart best engelskkunnskaper, selv blant små barn. Filippinene og Øst-timor er de eneste landene i regionen hvor kristendom er den dominerende religionen, og dermed landene hvor de feirer jul på lignende måter som hjemme. Følg med i neste ukes innlegg for å se mer fra julefeiring og snorkling på Siquijor.  
+Etter mye leting på Panglao, og etter hvert litt lenger unna, endte vi på naboøyen Siquijor. Øyen er på størrelse med Osterøy og har litt over 100 000 innbyggere. Allerede på tuktukturen fra fergekaien til gjestehuset merket vi en helt annen atmosfære enn på Panglao, med et tydeligere lokalt preg, mindre synlige sosiale forskjeller og en langt mer avslappet stemning. Gjestehuset vi bor på drives av en ung belgisk familie, like utenfor landsbyen San Juan. Her er det en fin kombinasjon av lokalsamfunn, med park, kildebasseng og en flott kirke, samt mange veldig gode spisesteder og passe store gjestehus og hosteller. Filippinere er utrolig vennlige og imøtekommende og er lett å komme i prat med. Det er også det landet vi har besøkt med soleklart best engelskkunnskaper, selv blant små barn. Filippinene og Øst-timor er de eneste landene i regionen hvor kristendom er den dominerende religionen, og dermed landene hvor de feirer jul på lignende måter som hjemme. Følg med i neste ukes innlegg for å se mer fra julefeiring og snorkling på Siquijor. 
+
+**Ha en riktig god jul videre kjære lesere!**
 
 
 

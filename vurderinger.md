@@ -7,7 +7,7 @@ permalink: /vurderinger/
 
 <section class="page-intro review-intro">
   <h1>Vurderinger</h1>
-  <p class="page-subtitle">En oppsummering av stedene vi har opplevd på reisen. Vurderingene er basert på vår personlige subjektive opplevelse og våre inntrykk fra reisen. </p>
+  <p class="page-subtitle">En oppsummering av stedene vi har opplevd på reisen. Vurderingene er subjektive og gjenspeiler våre egne opplevelser og inntrykk fra reisen. </p>
 </section>
 
 {% assign reviews = site.data.vurderinger %}
