@@ -1043,5 +1043,5 @@ routes:
   - from: siquijor
     to: san-juan
     mode: "Scooter"
-    distance_km: 7.3
+    distance_km: 108 
 

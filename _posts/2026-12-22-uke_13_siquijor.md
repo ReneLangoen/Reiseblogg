@@ -1,6 +1,6 @@
 ---
-title: "Uke 13: "
-description: ""
+title: "Uke 13: Skamtrøtte på jakt etter juleidyll"
+description: "Etter en altfor lang reisedag fra Vietnam ankom vi Filippinene skamtrøtte og på jakt etter et sted å feire jul. Det viste seg at tropeparadiset vi hadde sett for oss, lå en eller to fergeturer lenger unna."
 location: "Siquijor, Filippinene"
 tags: [uke 13, Vietnam, Hà Nội, Filippinene, Cebu, Panglao, Siquijor, skamtrøtt, tropeøy]
 week_label: "Uke 13"
@@ -266,21 +266,25 @@ images:
 
 
 
-hero_image:
+hero_image: oyen-negros-i-bakgrunnen-med-vulkanen-cuernos-de-negros-pa-1862-meter
 ---
 
-## Skreddersydde klær i Hà Nội
-
-
-
 ## En litt for lang reisedag til Filippinene
+Reisedagen i Hà Nội startet med en rekke ærender: Klær skulle hentes hos tre forskjellige skreddere og sendes hjem til Norge, klær på vaskeriet, og Thea skulle reiseklareres på sykehuset, jamfør forrige ukes blogginnlegg. Godt slitne dro vi til flyplassen klokken ni på kvelden. Flyet skulle gå klokken ett på natten, men pådro seg 45 minutters forsinkelse etter boarding. Deretter fulgte tre og en halv times flytur uten søvn. Ute av tollen i Cebu City klokken seks om morgenen lokal tid var det bare å fortsette tuen – først med ferge til Bohol, så med lokaltransport til Panglao. Seksten timer etter at vi forlot AirBnBen i Hà Nội sto vi i hotellobbyen på Panglao, tjueåtte timer etter at vi startet dagen.
+
 
 ## Utforsking av Panglao
 
+Den opprinnelige planen da vi kom til Panglao var å finne et hyggelig lokalt sted å tilbringe julen og de neste tre ukene. Dette viste seg å være vanskeligere enn vi først trodde. En del av grunnen er at vi var sent ute, og ønsket å flytte inn etter bare noen dager. En annen var at Panglao i stor grad er dominert av store resorter og hoteller med lite tilknytning til lokalsamfunnet. De sosiale forskjellene var også svært synlige, med luksuriøse resorter side om side med utbredt fattigdom. Flere butikker, kafeer og hoteller hadde egne sikkerhetsvakter for å sørge for at kun betalende gjester hadde tilgang. Det var ikke fattigdommen i seg selv vi reagerte på, men det tydelige skillet mellom turistene og lokalbefolkningen. Vi ønsket heller å bo et sted hvor vi kunne ta del i lokalsamfunnet enn å være avskjermet fra det.
+
+
 ## Til Siquijor for å feire jul 
-{% include side-image.html id="" %}
-{% include side-image.html id="" %}
-{% include side-image.html id="" %}
-{% include side-image.html id="" %}
-{% include side-image.html id="" %}
-{% include side-image.html id="" %}
+
+Etter mye leting på Panglao, og etter hvert litt lenger unna, endte vi på naboøyen Siquijor. Øyen er på størrelse med Osterøy og har litt over 100 000 innbyggere. Allerede på tuktukturen fra fergekaien til gjestehuset merket vi en helt annen atmosfære enn på Panglao, med et tydeligere lokalt preg, mindre synlige sosiale forskjeller og en langt mer avslappet stemning. Gjestehuset vi bor på drives av en ung belgisk familie, like utenfor landsbyen San Juan. Her er det en fin kombinasjon av lokalsamfunn, med park, kildebasseng og en flott kirke, samt mange veldig gode spisesteder og passe store gjestehus og hosteller. Filippinere er utrolig vennlige og imøtekommende og er lett å komme i prat med. Det er også det landet vi har besøkt med soleklart best engelskkunnskaper, selv blant små barn. Filippinene og Øst-timor er de eneste landene i regionen hvor kristendom er den dominerende religionen, og dermed landene hvor de feirer jul på lignende måter som hjemme. Følg med i neste ukes innlegg for å se mer fra julefeiring og snorkling på Siquijor.  
+
+
+
+{% include side-image.html id="dresser" %}
+{% include side-image.html id="st-augustine-parish-kirken" %}
+{% include side-image.html id="restauranten-pa-bohol-bee-farm" %}
+{% include side-image.html id="tubod-stranden-er-et-marinreservat-som-er-ypperlig-for-snorkling" %}
