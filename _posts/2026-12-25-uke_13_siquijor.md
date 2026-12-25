@@ -23,7 +23,7 @@ images:
 
   - id: utenfor-banh-mi-25-er-det-alltid-ko-av-god-grunn
     src: "/pictures/week-13/Utenfor_Banh_Mi_25_er_det_alltid_k%C3%B8_av_god_grunn.jpeg"
-    caption: "Utenfor Banh Mi 25 er det alltid kø av god grunn"
+    caption: "Utenfor Banh Mi 25 er det alltid kø, og av god grunn!"
     city: "Hà Nội"
     country: "Vietnam"
 
