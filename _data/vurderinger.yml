@@ -29,7 +29,7 @@
     - "Seoul er en rå storby"
   negative:
     - "Gale bussjåfører"
-    - "Dyrt for å være sørøst-asia"
+    - "Dyrt for å være øst-asia"
   comment: ""
   days: 7
   cities: 2
@@ -49,19 +49,19 @@
 
 - country: Vietnam
   positive:
-    - ""
-    - ""
-    - ""
+    - "Veldig variert og mye å se"
+    - "Smaksrik mat"
+    - "Billig"
   negative:
-    - ""
-    - ""
-    - ""
+    - "Kaotisk trafikk"
+    - "Pågående salgskultur"
+    - "Luftforurensning"
   comment: ""
   days: 22
   cities: 6
   categories:
     - name: Inntrykk
-      score: 3
+      score: 4
     - name: Aktiviteter
       score: 6
     - name: Trafikk og framkommelighet
@@ -75,12 +75,12 @@
 
 - country: Kambodsja
   positive:
-    - ""
-    - ""
-    - ""
+    - "Kultur og historie"
+    - "Billig"
+    - "Tropeøyer"
   negative:
-    - ""
-    - ""
+    - "Store sosiale forskjeller"
+    - "Dårlig infrastruktur"
     - ""
   comment: ""
   days: 13

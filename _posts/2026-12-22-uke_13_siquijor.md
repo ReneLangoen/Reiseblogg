@@ -269,7 +269,15 @@ images:
 hero_image:
 ---
 
-## Yoga med en neo-hippie
+## Skreddersydde klær i Hà Nội
+
+
+
+## En litt for lang reisedag til Filippinene
+
+## Utforsking av Panglao
+
+## Til Siquijor for å feire jul 
 {% include side-image.html id="" %}
 {% include side-image.html id="" %}
 {% include side-image.html id="" %}
